@@ -49,39 +49,39 @@ Basically, blocks are a section of code. Usually, each "command" in a program is
 Now, how about those expressions? What are those? Well, basically, they are anything that evaluates to true or false. Let's look at a few.
 
 Pretty Much Universal $#8600;
-<kbd><pre>TRUE</pre></kbd>
+<br><kbd><pre>TRUE</pre></kbd>
 <code><pre>true</pre></code>
 <samp><pre>=true</pre></samp>
-<kbd><pre>FALSE</pre></kbd>
+<br><kbd><pre>FALSE</pre></kbd>
 <code><pre>false</pre></code>
 <samp><pre>=false</pre></samp>
 Java&amp;C# &#8600;
-<kbd><pre>EQUALS</pre></kbd>
+<br><kbd><pre>EQUALS</pre></kbd>
 <code><pre>1 == 2</pre></code>
 <samp><pre>=false</pre></samp>
-<kbd><pre>NOT EQUALS</pre></kbd>
+<br><kbd><pre>NOT EQUALS</pre></kbd>
 <code><pre>1 != 2</pre></code>
 <samp><pre>=true</pre></samp>
-<kbd><pre>GREATER THAN</pre></kbd>
+<br><kbd><pre>GREATER THAN</pre></kbd>
 <code><pre>1 > 2</pre></code>
 <samp><pre>=false</pre></samp>
 Lua &#8600;
-<kbd><pre>EQUALS</pre></kbd>
+<br><kbd><pre>EQUALS</pre></kbd>
 <code><pre>1 == 2</pre></code>
 <samp><pre>=false</pre></samp>
-<kbd><pre>NOT EQUALS</pre></kbd>
+<br><kbd><pre>NOT EQUALS</pre></kbd>
 <code><pre>1 ~= 2</pre></code>
 <samp><pre>=true</pre></samp>
-<kbd><pre>GREATER THAN</pre></kbd>
+<br><kbd><pre>GREATER THAN</pre></kbd>
 <code><pre>1 > 2</pre></code>
 <samp><pre>=false</pre></samp>
 ComputerEnglish &#8600; (additional ways to write an expression are in parenthesis)
-<kbd><pre>EQUALS</pre></kbd>
+<br><kbd><pre>EQUALS</pre></kbd>
 <code><pre>1 is 2 (1 is equal to 2) (1 is the same as 2)</pre></code>
 <samp><pre>=false</pre></samp>
-<kbd><pre>NOT EQUALS</pre></kbd>
+<br><kbd><pre>NOT EQUALS</pre></kbd>
 <code><pre>1 is not 2 (1 is not equal to 2) (1 is not the same as 2)</pre></code>
 <samp><pre>=true</pre></samp>
-<kbd><pre>GREATER THAN</pre></kbd>
+<br><kbd><pre>GREATER THAN</pre></kbd>
 <code><pre>1 is greater than 2 (1 is more than 2) (1 is larger than 2)</pre></code>
 <samp><pre>=false</pre></samp>

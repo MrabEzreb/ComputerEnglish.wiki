@@ -1,3 +1,4 @@
+<h1>ComputerEnglish Wiki</h1>
 Welcome to the ComputerEnglish wiki!
 Here I will be putting the documentation for ComputerEnglish, including, but not limited to:
 <ul>
@@ -14,4 +15,4 @@ And finally...
 If you can't tell, I am going to be talking about the VisualScript Code Designer (or VSCD) a lot. Why? Well, for a pretty simple reason.
 When you "design" code in the VisualScript code editor, the design itself is stored in variables, filled with crazy bytecode that nobody understands.
 However, when you save a project in VSCD, the design is converted into ComputerEnglish code, and saved into a file.
-Check out over here for a more detailed explaination of how ComputerEnglish works.
+Check out over [[here|How_ComputerEnglish_Works]] for a more detailed explaination of how ComputerEnglish works.
