@@ -89,3 +89,10 @@ ComputerEnglish &#8600; (additional ways to write an expression are in parenthes
 <br><kbd><pre>GREATER THAN</pre></kbd>
 <code><pre>is 1 greater than 2? (is 1 more than 2?) (is 1 larger than 2?)</pre></code>
 <samp><pre>=false</pre></samp>
+
+Now, how does ComputerEnglish do things? Well, the syntax is pretty interesting, it's very different from most programming languages.<br>
+<ul>
+<li>CE line endings are periods or fullstops (.)</li>
+<li>Blocks are begun with a colon (:) and ended with an exclaimation point (!)</li>
+<li>Expressions actually have a start and end as well. All expressions start with "is" and end with a question mark (?)</li>
+</ul>
