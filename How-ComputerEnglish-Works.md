@@ -1,0 +1,87 @@
+<h1>How ComputerEnglish Works</h1>
+<ul>
+ComputerEnglish is an interesting programming language. When you compile your code, it parses the text and converts everything into "Blocks." Here are some examples of blocks in other programming languages:
+
+Java&amp;C# &#8600;
+<code><pre>
+//Basic Block
+{
+}
+//If Block
+if (expression) {
+
+}
+//While Block
+while (expression) {
+}
+</pre></code>
+Lua &#8600;
+<code><pre>
+//Basic Block
+&lt;some beginning&gt;
+end
+//If Block
+if expression then
+
+end
+//While Block
+while expression do
+
+end
+</pre></code>
+ComputerEnglish &#8600;
+<code><pre>
+//Basic Block
+//This is not actually used except for formatting of code, it doesn't really do much!
+:
+.
+//If Block
+if expression then:
+
+.
+//While Block
+//There is a typical while loop for us veteran programmers to use, however, this is the one that it is preferred to use
+as long as expression do:
+
+.
+</pre></code>
+Basically, blocks are a section of code. Usually, each "command" in a program is on its own line, but most programming languages have some way of putting an entire block on one line. In ComputerEnglish, blocks begin with a colon (:) and end with a period/fullstop (.).
+Now, how about those expressions? What are those? Well, basically, they are anything that evaluates to true or false. Let's look at a few.
+
+Pretty Much Universal $#8600;
+<kbd><pre>TRUE</pre></kbd>
+<code><pre>true</pre></code>
+<samp><pre>=true</pre></samp>
+<kbd><pre>FALSE</pre></kbd>
+<code><pre>false</pre></code>
+<samp><pre>=false</pre></samp>
+Java&amp;C# &#8600;
+<kbd><pre>EQUALS</pre></kbd>
+<code><pre>1 == 2</pre></code>
+<samp><pre>=false</pre></samp>
+<kbd><pre>NOT EQUALS</pre></kbd>
+<code><pre>1 != 2</pre></code>
+<samp><pre>=true</pre></samp>
+<kbd><pre>GREATER THAN</pre></kbd>
+<code><pre>1 > 2</pre></code>
+<samp><pre>=false</pre></samp>
+Lua &#8600;
+<kbd><pre>EQUALS</pre></kbd>
+<code><pre>1 == 2</pre></code>
+<samp><pre>=false</pre></samp>
+<kbd><pre>NOT EQUALS</pre></kbd>
+<code><pre>1 ~= 2</pre></code>
+<samp><pre>=true</pre></samp>
+<kbd><pre>GREATER THAN</pre></kbd>
+<code><pre>1 > 2</pre></code>
+<samp><pre>=false</pre></samp>
+ComputerEnglish &#8600; (additional ways to write an expression are in parenthesis)
+<kbd><pre>EQUALS</pre></kbd>
+<code><pre>1 is 2 (1 is equal to 2) (1 is the same as 2)</pre></code>
+<samp><pre>=false</pre></samp>
+<kbd><pre>NOT EQUALS</pre></kbd>
+<code><pre>1 is not 2 (1 is not equal to 2) (1 is not the same as 2)</pre></code>
+<samp><pre>=true</pre></samp>
+<kbd><pre>GREATER THAN</pre></kbd>
+<code><pre>1 is greater than 2 (1 is more than 2) (1 is larger than 2)</pre></code>
+<samp><pre>=false</pre></samp>
