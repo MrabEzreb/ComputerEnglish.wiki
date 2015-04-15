@@ -5,48 +5,39 @@ ComputerEnglish is an interesting programming language. When you compile your co
 Java&amp;C# &#8600;
 <code><pre>
 //Basic Block
-{
-<br>
+{<br>
 }
 //If Block
-if (expression) {
-<br>
+if (expression) {<br>
 }
 //While Block
-while (expression) {
-<br>
+while (expression) {<br>
 }
 </pre></code>
 Lua &#8600;
 <code><pre>
 //Basic Block
-&lt;some beginning&gt;
-<br>
+&lt;some beginning&gt;<br>
 end
 //If Block
-if expression then
-<br>
+if expression then<br>
 end
 //While Block
-while expression do
-<br>
+while expression do<br>
 end
 </pre></code>
 ComputerEnglish &#8600;
 <code><pre>
 //Basic Block
 //This is not actually used except for formatting of code, it doesn't really do much!
-:
-<br>
+:<br>
 !
 //If Block
-if expression then:
-<br>
+if expression then:<br>
 !
 //While Block
 //There is a typical while loop for us veteran programmers to use, however, this is the one that it is preferred to use
-as long as expression do:
-<br>
+as long as expression do:<br>
 !
 </pre></code>
 Basically, blocks are a section of code. Usually, each "command" in a program is on its own line, but most programming languages have some way of putting an entire block on one line. In ComputerEnglish, blocks begin with a colon (:) and end with a period/fullstop (.).
